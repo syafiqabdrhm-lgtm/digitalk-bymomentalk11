@@ -1,0 +1,39 @@
+node_modules/
+.vercel/
+.env
+.env.*
+digitalk_by_momentalk/config.js
+supabase/.temp/
+supabase/functions/.env
+supabase/backups/*.sql
+supabase/backups/*.dump
+*.backup.sql
+digitalk-*-backup-*.json
+digitalk-*-20*.json
+*.log
+test-results/
+playwright-report/
+docs/e2e-regression-results/
+supabase/backups/BACKUP_VERIFICATION.txt
+
+# Preventive: certificates, private keys & local secret files
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.jks
+.envrc
+secrets.*
+
+# Preventive: Cloudflare / Wrangler local secrets
+.dev.vars
+.wrangler/
+
+# Preventive: entire Supabase backups directory
+supabase/backups/
+
+# Local AI tooling, skills & MCP config (keep local, do not publish)
+.agents/
+skills-lock.json
